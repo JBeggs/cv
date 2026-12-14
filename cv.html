@@ -1,401 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jody Beggs - CV</title>
-    <style>
-        body {
-            font-family: 'Roboto', Arial, sans-serif;
-            line-height: 1.6;
-            margin: 20px auto;
-            max-width: 900px; /* Constrain width for better readability */
-            color: #333;
-            background-color: #f9f9f9;
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 30px;
-            padding: 20px;
-            background-color: #ffffff;
-            border-bottom: 1px solid #eee;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-        }
-        .header h1 {
-            margin: 0;
-            color: #2c3e50;
-            font-size: 2.5em;
-            font-weight: 700;
-        }
-        .header p {
-            margin: 8px 0;
-            font-size: 1.1em;
-            color: #555;
-        }
-        .header a {
-            color: #3498db;
-            text-decoration: none;
-        }
-        .header a:hover {
-            text-decoration: underline;
-        }
-        .section {
-            margin-bottom: 25px;
-            padding: 20px;
-            background-color: #ffffff;
-            border-radius: 5px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            /* Page break control */
-            page-break-inside: avoid;
-        }
-        .section h2 {
-            border-bottom: 2px solid #3498db; /* Accent color */
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            color: #2c3e50;
-            font-size: 1.8em;
-            font-weight: 600;
-            page-break-after: avoid;
-        }
-        .experience-item, .project-item, .education-item {
-            margin-bottom: 20px;
-            padding-left: 15px;
-            border-left: 3px solid #eee;
-            page-break-inside: avoid;
-        }
-        .experience-item h3, .project-item h3, .education-item h3 {
-            margin: 0;
-            color: #34495e;
-            font-size: 1.3em;
-            font-weight: 600;
-            page-break-after: avoid;
-        }
-        .experience-item p, .project-item p, .education-item p {
-            margin: 5px 0;
-            color: #666;
-            font-size: 0.95em;
-        }
-        .experience-item ul, .project-item ul, .experience-item ol, .project-item ol {
-            margin-left: 25px;
-            padding: 0;
-        }
-        .experience-item li, .project-item li {
-            margin-bottom: 5px;
-        }
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            list-style: none;
-            padding: 0;
-            margin-top: 10px;
-        }
-        .skills-list li {
-            background-color: #e8f4fd; /* Light blue for skills */
-            color: #2c3e50;
-            padding: 8px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
-            font-weight: 500;
-            border: 1px solid #d0e8f8;
-        }
-        /* For print */
-        @media print {
-            body {
-                margin: 0.5in; /* Add some margin for printing */
-                box-shadow: none;
-                max-width: 100%;
-                background-color: #ffffff;
-            }
-            .header, .section {
-                box-shadow: none;
-                border-radius: 0;
-            }
-            a {
-                text-decoration: none;
-                color: inherit;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jody Beggs - CV</title>
+<meta name="description" content="Jody Beggs: AI product builder and full-stack developer (Python, Django, Next.js). CV.">
+<link rel="icon" type="image/png" href="mercenary_logo_small.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/cv/cv.css">
 </head>
 <body>
-    <div class="header">
-        <h1>Jody Beggs</h1>
-        <p><strong>Email:</strong> django.python.pro@gmail.com | <strong>Phone:</strong> +27725235515 | <strong>Location:</strong> Hartebeespoort, South Africa | <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jody-beggs-63953787">jody-beggs-63953787</a></p>
-    </div>
+<nav class="toolbar no-print" aria-label="CV actions">
+  <a href="/" class="back">&larr; <span class="long">Back to </span>site</a>
+  <div class="actions">
+    <a class="btn ghost" href="Jody_Beggs_CV.pdf" download>Download PDF</a>
+    <button class="btn" type="button" onclick="window.print()">Print<span class="long"> / Save as PDF</span></button>
+  </div>
+</nav>
+<main class="cv">
+<header class="band">
+  <img class="photo" src="assets/cv/photo.jpg" alt="Photo of Jody Beggs" width="132" height="132">
+  <div class="id">
+    <h1>Jody Beggs</h1>
+    <p class="title">AI Product Builder | Full-Stack Developer | Python &amp; Django</p>
+    <ul class="contact">
+      <li><span class="k">Email</span> <a href="mailto:django.python.pro@gmail.com">django.python.pro@gmail.com</a></li>
+      <li><span class="k">Phone</span> <a href="tel:+27725235515">+27725235515</a></li>
+      <li><span class="k">Location</span> Hartebeespoort, South Africa</li>
+      <li><span class="k">LinkedIn</span> <a href="https://www.linkedin.com/in/jody-beggs-63953787" target="_blank" rel="noopener">jody-beggs-63953787</a></li>
+      <li><span class="k">GitHub</span> <a href="https://github.com/JBeggs" target="_blank" rel="noopener">github.com/JBeggs</a></li>
+    </ul>
+  </div>
+</header>
 
-    <div class="section">
-        <h2>Summary</h2>
-        <p>What excites me is science and the modern technology we find ourselves around. Apart from programming, hardware has a special place in my heart.</p>
-        <p>ESP32's are my latest pet project.</p>
-        <p><a href="https://www.espressif.com/en/products/socs/esp32">https://www.espressif.com/en/products/socs/esp32</a></p>
-        <p>Raspberry pi and arduino have opened remote control and motion control to the middle class and opened so many interesting opportunities.</p>
-        <p>I enjoy learning about new technologies and being challenged to think outside of the box.</p>
-        <p>With AI it's now possible to start expanding on IoT</p>
-    </div>
+<section class="sec" id="profile">
+  <h2>Profile</h2>
+  <p>AI product builder and full-stack developer with 15+ years in the field, specialising in Python and Django architecture, SaaS backends and robust IoT hardware. Currently building 3 Pillars Digital, a development studio and digital ecosystem for small businesses in South Africa: a multi-tenant Django backend, a family of storefront templates hosted on Vercel, and an AI Site Builder that creates and publishes a complete small-business website from a conversation. Builds with AI coding agents (Cursor cloud agents) as part of his everyday workflow, backed by thorough automated testing. Remote capable, operating out of South Africa.</p>
+  <div class="stats"><div class="stat"><span class="num">15+</span><span class="lbl">Years in field</span></div><div class="stat"><span class="num">40+</span><span class="lbl">Tech stacks</span></div><div class="stat"><span class="num">7</span><span class="lbl">Storefront templates</span></div><div class="stat"><span class="num">4</span><span class="lbl">Site Builder languages</span></div></div>
+</section>
 
-    <div class="section">
-        <h2>Skills</h2>
-        <ul class="skills-list">
-            <li>Python</li>
-            <li>Django</li>
-            <li>Git</li>
-            <li>Postman</li>
-            <li>PyCharm</li>
-            <li>Unit Testing</li>
-            <li>pytest</li>
-            <li>Ubuntu</li>
-            <li>Scrum</li>
-            <li>Docker</li>
-            <li>Laravel</li>
-            <li>Kubernetes</li>
-            <li>Ansible</li>
-            <li>Slack</li>
-            <li>JavaScript</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>MySQL</li>
-            <li>PHP</li>
-            <li>WordPress</li>
-            <li>PostgreSQL</li>
-            <li>CodeIgniter</li>
-            <li>Bash</li>
-            <li>CakePHP</li>
-            <li>GIMP</li>
-            <li>Nginx</li>
-            <li>Apache HTTP Server</li>
-            <li>Bootstrap</li>
-            <li>GitHub</li>
-            <li>GitLab</li>
-            <li>RESTful API Design</li>
-            <li>Android Studio</li>
-            <li>Selenium WebDriver</li>
-            <li>Xcode</li>
-            <li>iOS</li>
-            <li>Appium</li>
-            <li>Playwright</li>
-            <li>Cursor</li>
-            <li>OpenAI API</li>
-            <li>Anthropic Claude API</li>
-            <li>jQuery</li>
-            <li>XML</li>
-            <li>Windows XP</li>
-            <li>Elasticsearch</li>
-            <li>Sourcetree</li>
-        </ul>
-    </div>
+<section class="sec" id="ai">
+  <h2>AI Developments</h2>
+  <article class="current">
+    <div class="tl-head"><h3><span class="pill">Current role</span> Founder &amp; Developer, building AI websites</h3><span class="date">Mar 2026 - Present</span></div>
+    <p class="org">3 Pillars Digital &middot; <a href="https://3pillars-frontend.vercel.app" target="_blank" rel="noopener">3pillars-frontend.vercel.app</a></p>
+    <p>A development studio and digital ecosystem for small businesses in South Africa, built around three pillars: a SaaS platform (monthly subscriptions for small businesses), custom development (bespoke websites and mobile apps for Android and iOS) and content monetisation (an author platform with advertising revenue). Building it with a team: storefront templates, live customer sites, the multi-tenant backend and the AI Site Builder.</p>
+  </article>
+  <div class="timeline">
+    <article class="tl-item hot">
+      <div class="tl-head"><h3>AI Site Builder <span class="pill">Latest project</span></h3><span class="date">Dec 2026 - Present</span></div>
+      <p class="org">Next.js on Vercel + 3 Pillars Django backend</p>
+      <p>A chat-based onboarding wizard that builds and publishes a full small-business website (shop, blog, FAQ and branding) from a conversation.</p><ul><li>Works in English, Afrikaans, isiZulu and isiXhosa; generates logos and banners with AI (Google Gemini).</li><li>Owner-dashboard AI assistant that edits products, company details and blog posts through validated change sets, and asks for any missing details instead of guessing.</li><li>First-visit walkthrough, AI usage metering, and plans and billing with Yoco and PayFast.</li><li>Publishes sites through GitHub commits to Vercel; failed builds are captured into todo files for coding agents to fix.</li><li>WCAG AA accessibility and mobile testing; full Playwright end-to-end suites (about 190 browser tests) plus 500+ unit tests.</li></ul>
+    </article>
+    <article class="tl-item keep">
+      <div class="tl-head"><h3>3 Pillars Backend</h3></div>
+      <p class="org">Django REST API on PythonAnywhere: <a href="https://3pillars.pythonanywhere.com/api" target="_blank" rel="noopener">3pillars.pythonanywhere.com/api</a></p>
+      <p>The multi-tenant Django backend (GitHub: JBeggs/3pillars-backend) that powers the templates, sites and AI Site Builder.</p><ul><li>Multi-tenant companies with plans (free, basic, premium, enterprise), profile roles and site-builder registration; business registration and onboarding workflow with automatic company activation.</li><li>E-commerce: company-scoped products, server-side carts, orders, PayFast and Yoco payments, Courier Guy / Pudo shipping and sales analytics.</li><li>Blog and multi-tenant news content, CRM (deals, contacts, companies, tasks, leads), email marketing and an OpenAI-based chatbot app.</li><li>LinkedIn and Meta connectors (Facebook, Instagram, WhatsApp) feeding a unified inbox; Firebase Cloud Messaging push notifications.</li><li>Celery background jobs (webhooks, notifications) with Redis; JWT authentication, Swagger/OpenAPI docs; pytest suites run on GitHub Actions.</li><li>Stack: Django 5.2, Django REST Framework, Simple JWT, MySQL/PostgreSQL, Celery, Firebase Admin, OpenAI.</li></ul>
+    </article>
+    <article class="tl-item keep">
+      <div class="tl-head"><h3>3 Pillars Storefront Templates</h3></div>
+      <div class="tpl-block"><p class="org"><a href="https://3pillars-frontend.vercel.app/templates" target="_blank" rel="noopener">3pillars-frontend.vercel.app/templates</a></p>
+      <p>Vertical-ready storefront templates backed by the 3 Pillars django-crm backend, so a business can pick a look that matches it.</p>
+      <div class="tiles"><a class="tile" href="https://honey-nu-blush.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-honey.jpg" alt="Screenshot of the Honey site" loading="eager">
+  <span class="tile-body"><strong>Honey</strong><span class="tag">Local honey &amp; bee products</span><span class="desc">Farm-to-jar catalogue with seasonal batches and subscription-friendly product shelves.</span><span class="url">honey-nu-blush.vercel.app</span></span></a><a class="tile" href="https://jams-and-sauces.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-jams.jpg" alt="Screenshot of the Jams &amp; Sauces site" loading="eager">
+  <span class="tile-body"><strong>Jams &amp; Sauces</strong><span class="tag">Small-batch preserves</span><span class="desc">Food vertical with category shelves, returns policy and Courier Guy checkout.</span><span class="url">jams-and-sauces.vercel.app</span></span></a><a class="tile" href="https://distillery-phi.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-distillery.jpg" alt="Screenshot of the Distillery site" loading="eager">
+  <span class="tile-body"><strong>Distillery</strong><span class="tag">Craft spirits</span><span class="desc">Premium brand presentation with age-gate ready product pages and tasting notes.</span><span class="url">distillery-phi.vercel.app</span></span></a><a class="tile" href="https://clothing-sooty-omega.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-clothing.jpg" alt="Screenshot of the Clothing site" loading="eager">
+  <span class="tile-body"><strong>Clothing</strong><span class="tag">Apparel &amp; accessories</span><span class="desc">Size-aware product grids and lookbook-style article syndication from Riverside Herald.</span><span class="url">clothing-sooty-omega.vercel.app</span></span></a><a class="tile" href="https://micro-controller-smoky.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-esp32.jpg" alt="Screenshot of the ESP32 IoT site" loading="eager">
+  <span class="tile-body"><strong>ESP32 IoT</strong><span class="tag">Electronics &amp; kits</span><span class="desc">Technical catalogue with spec-heavy product data and documentation links.</span><span class="url">micro-controller-smoky.vercel.app</span></span></a><a class="tile" href="https://seeds-iota.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-seeds.jpg" alt="Screenshot of the Seeds site" loading="eager">
+  <span class="tile-body"><strong>Seeds</strong><span class="tag">Heirloom seeds &amp; gardening</span><span class="desc">Seasonal inventory with growing guides pulled from syndicated articles.</span><span class="url">seeds-iota.vercel.app</span></span></a><a class="tile" href="https://plant-sanctuary.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-plant.jpg" alt="Screenshot of the Plant Sanctuary site" loading="eager">
+  <span class="tile-body"><strong>Plant Sanctuary</strong><span class="tag">Indoor plants &amp; care</span><span class="desc">Living inventory with care guides and local delivery rules.</span><span class="url">plant-sanctuary.vercel.app</span></span></a><a class="tile" href="https://3pillars-frontend.vercel.app" target="_blank" rel="noopener">
+  <img src="assets/cv/tpl-portal.jpg" alt="Screenshot of the 3 Pillars Business Portal site" loading="eager">
+  <span class="tile-body"><strong>3 Pillars Business Portal</strong><span class="tag">Business portal</span><span class="desc">Websites and online shops for local South African businesses.</span><span class="url">3pillars-frontend.vercel.app</span></span></a></div></div>
+      <p class="live-h"><strong>Live sites built on the platform</strong></p>
+      <ul><li>A honey, jams and sauces store</li><li>Riverside Herald, local news and business directory that syndicates articles to tenant storefronts (<a href="https://riverside-herald.vercel.app" target="_blank" rel="noopener">riverside-herald.vercel.app</a>)</li><li>Past &amp; Present, vintage and collectibles storefront (<a href="https://past-and-present.co.za" target="_blank" rel="noopener">past-and-present.co.za</a>)</li></ul>
+    </article>
+    <article class="tl-item">
+      <div class="tl-head"><h3>Social Posting Tool <span class="pill muted">In progress</span></h3></div>
+      <p>Compose once, share everywhere, with a content calendar. Built on his Next.js storefront (JBeggs/past-and-present) and the 3 Pillars backend.</p>
+    </article>
+    <article class="tl-item">
+      <div class="tl-head"><h3>AI-Assisted Development</h3></div>
+      <p>Builds using AI coding agents (Cursor cloud agents) as part of his workflow, alongside Cursor, the OpenAI API and the Anthropic Claude API.</p>
+    </article>
+  </div>
+</section>
 
-    <div class="section">
-        <h2>Work Experience</h2>
-        <div class="experience-item">
-            <h3>QA Tester</h3>
-            <p><strong>Kastelo</strong> | October 2024 - Present</p>
-            <p>Automating user interactions on mobile devices using Appium and WebdriverIO to test complex user flows.</p>
-            <ul>
-                <li>Utilized Android Studio and Xcode for device-specific testing.</li>
-                <li>Implemented Playwright for web-based scripting and cross-platform automation.</li>
-                <li>Developed a unified codebase that runs tests for both Android and iOS simultaneously.</li>
-                <li>Integrated AI to assist in deciphering selectors and optimizing test flows.</li>
-                <li>Streamlined repetitive front-end testing tasks, including auto-detection of devices and dynamic configuration management.</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Python Programmer</h3>
-            <p><strong>Cullinan Holdings Limited</strong> | November 2020 - April 2023</p>
-            <p><strong>Django Python Developer</strong></p>
-            <ol>
-                <li>Monitored and maintained operational readiness of middleware applications.</li>
-                <li>Worked independently to design, develop, and test code.</li>
-                <li>Designed web-based assets for deployment on cloud computing platforms.</li>
-                <li>Stayed current on developments in related Python frameworks.</li>
-                <li>Translated business requirements into logical and physical file structure designs.</li>
-                <li>Developed Django Python for a small development team, focused on the tourist industry.</li>
-            </ol>
-            <p><strong>Streamlined error reporting using Loggly (Solar Winds) to alert when Django throws an error.</strong></p>
-            <p>Error Logging: Loggly-python-handler==1.0.1</p>
-            <p>And integrated the OTP process into the login process using a custom backend.</p>
-            <p><strong>Database</strong></p>
-            <p>Postgres (psycopg2)</p>
-            <p><strong>Using Django Tenants to develop software</strong></p>
-            <p>Django-tenants</p>
-            <p>This made the development a "Software as a Service" product.</p>
-            <p>This application enables Django-powered websites to have multiple tenants via PostgreSQL schemas. A vital feature for every Software-as-a-Service website.</p>
-            <p><strong>Developed software for the following tenants:</strong></p>
-            <ul>
-                <li><a href="https://followme2africa.udms.cullinan.systems">https://followme2africa.udms.cullinan.systems</a></li>
-                <li><a href="https://thompsonsafrica.udms.cullinan.systems">https://thompsonsafrica.udms.cullinan.systems</a></li>
-                <li><a href="https://africandiamondtours.udms.cullinan.systems">https://africandiamondtours.udms.cullinan.systems</a></li>
-                <li><a href="https://cullinanguidedjourneys.udms.cullinan.systems">https://cullinanguidedjourneys.udms.cullinan.systems</a></li>
-                <li><a href="https://grosvenortours.udms.cullinan.systems">https://grosvenortours.udms.cullinan.systems</a></li>
-                <li><a href="https://planetafricatours.udms.cullinan.systems">https://planetafricatours.udms.cullinan.systems</a></li>
-                <li><a href="https://springbokatlas.udms.cullinan.systems">https://springbokatlas.udms.cullinan.systems</a></li>
-                <li><a href="https://thompsonsgateway.udms.cullinan.systems">https://thompsonsgateway.udms.cullinan.systems</a></li>
-                <li><a href="https://cullinanjapan.udms.cullinan.systems">https://cullinanjapan.udms.cullinan.systems</a></li>
-                <li><a href="https://thompsonsholidays.udms.cullinan.systems">https://thompsonsholidays.udms.cullinan.systems</a></li>
-                <li><a href="https://cullinannamibia.udms.cullinan.systems">https://cullinannamibia.udms.cullinan.systems</a></li>
-                <li><a href="https://thompsonschina.udms.cullinan.systems">https://thompsonschina.udms.cullinan.systems</a></li>
-                <li><a href="https://africandiamondtours.udms.cullinan.systems">https://africandiamondtours.udms.cullinan.systems</a></li>
-                <li><a href="https://cotweb.udms.cullinan.systems">https://cotweb.udms.cullinan.systems</a></li>
-            </ul>
-            <p><strong>Python 3.6</strong></p>
-            <p><strong>Django Stack</strong></p>
-            <p>Django==2.2.1</p>
-            <p>Django-autocomplete-light==3.5.1</p>
-            <p>django-ckeditor==6.0.0</p>
-            <p>django-cors-headers==3.7.0</p>
-            <p>Django-crispy-forms==1.7.2</p>
-            <p>djangorestframework==3.10.3</p>
-            <p>Used Javascript all the time mainly (JQuery): validation for a variety of fields and situations.</p>
-        </div>
-        <div class="experience-item">
-            <h3>PHP Engineer</h3>
-            <p><strong>iono.fm</strong> | January 2014 - March 2014</p>
-            <ul>
-                <li>PHP (Laravel)</li>
-                <li>Introduction Docker and Kubernetics. Could build basic images and run images. I see the potential but lack the ambition to dive deeper.</li>
-                <li>Contracted out to VumaTel for development on their backend. At VumaTel we developed using Django and Ansible to automate deployment.</li>
-            </ul>
-            <p>My role was to develop on a Mac using VM WARE 6 to run Ubuntu 12.04.</p>
-            <p>We used Source Tree to manage a GitHub repository.</p>
-            <p>Iterm and byubo to manage and install the server software and deploy code using bash scripting.</p>
-            <p>Program in PHP using Sublime Text and CodeIgnitor to maintain and develop new modules for the web application.</p>
-            <p>Track bugs and issues on Bug Herder.</p>
-            <p>Keep on track with Trello to make sure I hit deadlines control workload.</p>
-            <p>Test using all browser and mobile devices.</p>
-        </div>
-        <div class="experience-item">
-            <h3>UI Designer</h3>
-            <p><strong>Bytes Managed Solutions</strong> | June 2014 - November 2014</p>
-            <ul>
-                <li>Upgrading Pick 'n Pay's smart shopper kiosk.</li>
-                <li>Tasked with using Internet Explorer and XML to manage a smart shopper Kiosk's products. This instance was smartphones.</li>
-                <li>Used a touch screen with gestures to browse and select any given product.</li>
-                <li>Device ran Windows XP.</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Python Engineer</h3>
-            <p><strong>KrazyBoys</strong> | November 2014 - March 2015</p>
-            <p>Sole purpose was to help on the development of <a href="https://thisisme.com/">https://thisisme.com/</a>.</p>
-            <p>Written in Python using the Django framework.</p>
-            <p><strong>Tools used in the development:</strong></p>
-            <ul>
-                <li>Sublime Text2</li>
-                <li>Ubuntu Desktop / Server</li>
-                <li>Git</li>
-                <li>Integrating 3rd party API for user validation.</li>
-                <li>Form creation with JavaScript validation</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Partner IT Specialist / Systems Engineer</h3>
-            <p><strong>MiServe</strong> | May 2015 - May 2016</p>
-            <ul>
-                <li>This startup was looking at addressing the internet access or lack thereof, in Observatory, Cape Town.</li>
-                <li>We bought wireless internet and were trying to set up small network nodes to sell the internet to business owners and homeowners. I started setting up the servers and configuring the individual nodes to share the data.</li>
-                <li>To keep it simple we used Squid as a proxy server. But 2g / 3g and larger players in the industry made it hard to get into the market...</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Manager</h3>
-            <p><strong>Bike Bar 58 Lower main Rd</strong> | April 2015 - December 2017</p>
-            <p>So I walked into this bar and four years later I left. What started out as a Sunday shift ended in me being manager.</p>
-        </div>
-        <div class="experience-item">
-            <h3>Python Engineer / CEO / Owner</h3>
-            <p><strong>Python Programming Solutions</strong> | May 2008 - Present</p>
-            <p>Developing a framework for hosting and managing fast, modern web applications.</p>
-            <ul>
-                <li>Integrated Django CRM as a backbone for content management (text, images, video).</li>
-                <li>Developed a management dashboard for businesses to update content and products.</li>
-                <li>Implemented e-commerce features including login management, product CRUD, and cart processing with Yoco integration.</li>
-                <li>Created an administrative interface for moderation and content oversight.</li>
-            </ul>
-            <p><strong>Projects:</strong></p>
-            <ul>
-                <li>Backend: <a href="https://3pillars.pythonanywhere.com/">3 Pillars Backend</a></li>
-                <li>Frontend: <a href="https://3pillars-frontend.vercel.app/">3 Pillars Management Dashboard</a></li>
-                <li>Demo: <a href="https://java-mellow-project.vercel.app/">Java Mellow E-commerce Demo</a></li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Junior Consultant</h3>
-            <p><strong>Tangent Solutions</strong> | March 2018 - February 2019</p>
-            <ul>
-                <li>PHP (Laravel)</li>
-                <li>Introduction Docker and Kubernetics. Could build basic images and run images. I see the potential but lack the ambition to dive deeper.</li>
-                <li>Contracted out to VumaTel for development on their backend. At VumaTel we developed using Django and Ansible to automate deployment.</li>
-            </ul>
-        </div>
-        <div class="experience-item">
-            <h3>Python Backend Developer</h3>
-            <p><strong>4-Sure</strong> | April 2019 - March 2020</p>
-            <p><strong>Pycharm</strong></p>
-            <p>First time I was forced to intimately grasp Pycharm and loved it. From setting up the virtual environment to running tests against the code-base and database. Still used the command line for Git but ended up creating tests to run against any client instance.</p>
-            <p><strong>Fault Finding and bug fixing</strong></p>
-            <p>Logging the functionality of a Class, Function or endpoint has become my top priority for one reason: the logged information can be used to create tests for that particular code. That means not only is it easier to create the test i.e. not faked and valid from the frontend, but once the test is using the logged data, you essentially start testing the developers use the correct data and receive valid errors or returned data. This also means when the code is worked on in the master, the tests created from logging can double-check that the functionality is still working.</p>
-            <p>Finally automation. We can use the tests to automate testing before the code is released live. This starts to ensure that, as a bug stomper, I don't chase bugs introduced by front-end software testers entering in random information and correct data structure is enforced.</p>
-            <p><strong>PyTest</strong></p>
-            <p>I found out the hard way that testing helps. Before adjusting a single letter of code, write a basic test to hit the endpoint/function and check the returned data. If needed inject test data. Can be tricky if you need to save or test against a database. Use Pycharm to manage the different tests.</p>
-            <p>Can integrate TOX if the environment allows.</p>
-            <p><strong>BUGS</strong></p>
-            <p>Every minor bug came through me. Replicating the error was task one. Which was a test and then fixing it easier. Trawling error logs to find clues and context was key.</p>
-            <p>First the client, the environment, Development, Staging or LIVE, and a claim number. All major traffic was focused on two main endpoints or Classes. Create and Update. Create being the easier, I created that one from code setup for me. Client aware i.e. used specific code for individual clients stored on the code.</p>
-            <p>Clients included Multichoice, Builders, and the insurance industry.</p>
-            <p>Managed through Jira (Attlassin) and linked to GitHub.</p>
-            <p><strong>Django rest API</strong></p>
-            <p>I was tasked with the creation of endpoints and functionality. Usually, I am given a JSON data packet then depending on what's needed either save/update the database, request external API, or code alternative functionality.</p>
-            <p><strong>Django Authentication</strong></p>
-            <p>Integrated OTP Authentication into the custom backend.</p>
-            <p><strong>GIT</strong></p>
-            <p>Branching of development and committing to the development branch for each customer. Never touching master. There were up to 8 clients linked through Atlassian.</p>
-            <p><strong>Team</strong></p>
-            <p>I've always worked in conjunction with other developers, allowing me to focus on the backend. I understand frontend, I need to, but my talent lies in the backend.</p>
-            <p>The only time you see my work is in the Documentation. The rest is endpoints and backend functionality hidden from view. Or when something not working.</p>
-        </div>
-    </div>
+<section class="sec" id="experience">
+  <h2>Work Experience</h2>
+  <div class="timeline"><article class="tl-item">
+  <div class="tl-head"><h3>Founder &amp; Developer</h3><span class="date">Mar 2026 - Present</span></div>
+  <p class="org">3 Pillars Digital</p><ul><li>Building AI websites for small businesses: storefront templates, live customer sites, the multi-tenant Django backend and the AI Site Builder (see AI Developments).</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Python Engineer / CEO / Owner</h3><span class="date">May 2008 - Present</span></div>
+  <p class="org">Python Programming Solutions</p><ul><li>Developing a framework for hosting and managing fast, modern web applications, with Django CRM as the backbone for content management (text, images, video).</li><li>Built a management dashboard where businesses log in to update content and products, plus an administrative interface for moderation and content oversight.</li><li>Implemented e-commerce features including login management, product CRUD and cart processing with Yoco integration (3 Pillars backend, 3 Pillars management dashboard, Java Mellow e-commerce demo).</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>QA Tester</h3><span class="date">Oct 2024 - Mar 2026</span></div>
+  <p class="org">Kastelo</p><ul><li>Automated user interactions on mobile devices with Appium and WebdriverIO to test complex user flows (login, signing with multiple uploads and camera use, adding test cards and processing payments).</li><li>Used Android Studio and Xcode for device-specific testing, and Playwright for web-based scripting and cross-platform automation.</li><li>Developed a unified codebase that runs one test for both Android and iOS, simultaneously, with auto-detection of devices and dynamic configuration management.</li><li>Integrated AI to decipher selectors and optimise test flows; tested the Django backend and the iOS/Android app frontend on staging.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Python Programmer (Django Python Developer)</h3><span class="date">Nov 2020 - Apr 2023</span></div>
+  <p class="org">Cullinan Holdings Limited</p><ul><li>Developed Django Python for a small development team focused on the tourist industry; worked independently to design, develop and test code.</li><li>Built a Software-as-a-Service product with django-tenants (multiple tenants via PostgreSQL schemas), delivering software for tour-operator tenants including Thompsons Africa, Springbok Atlas, Grosvenor Tours, Planet Africa Tours and African Diamond Tours.</li><li>Streamlined error reporting with Loggly (SolarWinds) to alert on Django errors, and integrated OTP into the login process using a custom authentication backend.</li><li>Monitored and maintained operational readiness of middleware applications; designed web assets for cloud deployment; translated business requirements into file-structure designs.</li><li>Stack: Python 3.6, Django 2.2, Django REST Framework, PostgreSQL (psycopg2), jQuery validation.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Python Backend Developer</h3><span class="date">Apr 2019 - Mar 2020</span></div>
+  <p class="org">4-Sure</p><ul><li>Fault finding and bug fixing: every minor bug came through him; replicated errors as tests, then fixed them, trawling logs across Development, Staging and Live.</li><li>Used logged data from classes, functions and endpoints to create realistic tests and automate testing before release (PyTest, PyCharm, TOX where possible).</li><li>Created Django REST API endpoints and functionality; integrated OTP authentication into the custom backend.</li><li>Client-aware code for up to 8 clients, including Multichoice, Builders and the insurance industry; per-customer Git branching managed through Jira (Atlassian) and GitHub.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Junior Consultant</h3><span class="date">Mar 2018 - Feb 2019</span></div>
+  <p class="org">Tangent Solutions</p><ul><li>PHP (Laravel) development; introduction to Docker and Kubernetes (building and running basic images).</li><li>Contracted to VumaTel for backend development, using Django and Ansible to automate deployment.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Manager</h3><span class="date">Apr 2015 - Dec 2017</span></div>
+  <p class="org">Bike Bar, 58 Lower Main Rd</p><ul><li>Started on a Sunday shift and progressed to manager.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Partner IT Specialist / Systems Engineer</h3><span class="date">May 2015 - May 2016</span></div>
+  <p class="org">MiServe</p><ul><li>Start-up addressing internet access in Observatory, Cape Town: set up servers and configured wireless network nodes to share data with businesses and homeowners, using Squid as a proxy server.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>Python Engineer</h3><span class="date">Nov 2014 - Mar 2015</span></div>
+  <p class="org">KrazyBoys</p><ul><li>Helped develop thisisme.com in Python/Django: integrated a third-party API for user validation and built forms with JavaScript validation (Ubuntu, Git, Sublime Text).</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>UI Designer</h3><span class="date">Jun 2014 - Nov 2014</span></div>
+  <p class="org">Bytes Managed Solutions</p><ul><li>Upgraded Pick n Pay&#x27;s Smart Shopper kiosk: managed the kiosk&#x27;s smartphone products with Internet Explorer and XML on a Windows XP touch-screen device with gesture browsing.</li></ul></article><article class="tl-item">
+  <div class="tl-head"><h3>PHP Engineer</h3><span class="date">Jan 2014 - Mar 2014</span></div>
+  <p class="org">iono.fm</p><ul><li>Developed and maintained web-application modules in PHP (CodeIgniter, Laravel) on Ubuntu in VMware, deploying with Bash scripting; managed code in GitHub via Sourcetree.</li><li>Tracked bugs in Bug Herder and deadlines in Trello; tested across browsers and mobile devices.</li></ul></article></div>
+</section>
 
-    <div class="section">
-        <h2>Projects</h2>
-        <div class="project-item">
-            <h3>3 Pillars</h3>
-            <p><strong>Created:</strong> January 25, 2026</p>
-            <p><a href="https://3pillars.pythonanywhere.com/">https://3pillars.pythonanywhere.com/</a></p>
-            <p>This is a backend that manages login, content, products, ecommerce etc</p>
-            <p>Uses django-crm and firebase to manage flows and contact relevant users.</p>
-            <p>Still working on the actual app</p>
-        </div>
-        <div class="project-item">
-            <h3>3 pillars frontend</h3>
-            <p><strong>Created:</strong> January 25, 2026</p>
-            <p><a href="https://3pillars-frontend.vercel.app/">https://3pillars-frontend.vercel.app/</a></p>
-            <p>Create and mange businesses registered with the site</p>
-            <p>Business owners portal to statistics and advanced feature, changing API key for yoco or courier guy</p>
-        </div>
-        <div class="project-item">
-            <h3>Java Mellow</h3>
-            <p><strong>Created:</strong> January 25, 2026</p>
-            <p><a href="https://java-mellow-project.vercel.app/">https://java-mellow-project.vercel.app/</a></p>
-            <p>An example of an integrated site</p>
-            <p>Login, crud for products and business owner or cart for registered users.</p>
-            <p>Cart working with yoco</p>
-        </div>
-        <div class="project-item">
-            <h3>Kastelo iOS and Android App testing</h3>
-            <p><strong>Created:</strong> January 26, 2026</p>
-            <p><a href="https://www.kastelo.co.za/">https://www.kastelo.co.za/</a></p>
-            <p>Didn't test the website, only the Django backend and the App frontend on Staging (QA)</p>
-            <p><a href="https://apps.apple.com/za/app/kastelo/id6447241940">https://apps.apple.com/za/app/kastelo/id6447241940</a></p>
-            <p><a href="https://apps.apple.com/za/app/kastelo/id6447241940">https://apps.apple.com/za/app/kastelo/id6447241940</a></p>
-        </div>
-    </div>
+<section class="sec" id="skills">
+  <h2>Skills</h2>
+  <div class="skills"><div class="skill"><h4>AI &amp; automation</h4><p>Cursor (AI coding agents), OpenAI API, Anthropic Claude API, Google Gemini (image generation)</p></div><div class="skill"><h4>Languages &amp; frameworks</h4><p>Python, Django, Django REST Framework, JavaScript, Next.js, jQuery, PHP, Laravel, CodeIgniter, CakePHP, HTML, CSS, Bootstrap, XML</p></div><div class="skill"><h4>Data &amp; infrastructure</h4><p>PostgreSQL, MySQL, Elasticsearch, Celery, Docker, Kubernetes, Ansible, Nginx, Apache HTTP Server, Ubuntu, Bash, Vercel, PythonAnywhere</p></div><div class="skill"><h4>Testing &amp; QA</h4><p>Unit testing, pytest, Playwright, Selenium WebDriver, Appium, WebdriverIO, Postman, Android Studio, Xcode, iOS</p></div><div class="skill"><h4>Integrations</h4><p>RESTful API design, Yoco, PayFast, Courier Guy, Meta and LinkedIn APIs, Firebase Cloud Messaging</p></div><div class="skill"><h4>Tools &amp; practice</h4><p>Git, GitHub, GitLab, Sourcetree, PyCharm, Scrum, Slack, WordPress, GIMP</p></div><div class="skill"><h4>Hardware &amp; IoT</h4><p>ESP32, Raspberry Pi, Arduino</p></div></div>
+</section>
 
-    <div class="section">
-        <h2>Education</h2>
-        <div class="education-item">
-            <h3>Alexandra High School</h3>
-            <p><strong>High School</strong> | 1994 - 1997</p>
-        </div>
-    </div>
+<section class="sec" id="education">
+  <h2>Education</h2>
+  <p><strong>Alexandra High School</strong> &middot; High School &middot; 1994 - 1997</p>
+</section>
+</main>
 </body>
 </html>
