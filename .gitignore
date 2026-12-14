@@ -37,3 +37,13 @@ yarn-error.log*
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# Large unused originals (resized copies are committed)
+*_original.png
+
+# Logs and caches
+*.log
+.coverage
+__pycache__/
+*.pyc
+.vercel
